@@ -1,0 +1,1 @@
+# A guide to starting a new project.
